@@ -1,0 +1,303 @@
+[
+  {
+    "nome": "React",
+    "descricao": "Uma biblioteca JavaScript para construir interfaces de usuário baseadas em componentes declarativos.",
+    "data_criacao": "2013",
+    "link": "https://reactjs.org/",
+    "tags": [
+      "frontend",
+      "biblioteca",
+      "UI/UX",
+      "componentes"
+    ]
+  },
+  {
+    "nome": "Go (Golang)",
+    "descricao": "Linguagem de programação compilada e estaticamente tipada, projetada pelo Google para eficiência e concorrência.",
+    "data_criacao": "2009",
+    "link": "https://go.dev/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "sistemas",
+      "concorrência"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Plataforma para desenvolver, enviar e executar aplicações dentro de containers leves e portáteis.",
+    "data_criacao": "2013",
+    "link": "https://www.docker.com/",
+    "tags": [
+      "containers",
+      "virtualização",
+      "devops",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "Vue.js",
+    "descricao": "Framework progressivo para a construção de interfaces de usuário reativas e aplicações single-page.",
+    "data_criacao": "2014",
+    "link": "https://vuejs.org/",
+    "tags": [
+      "frontend",
+      "framework",
+      "SPA",
+      "UI"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Poderoso sistema de banco de dados relacional e de código aberto, conhecido por sua robustez e conformidade com padrões.",
+    "data_criacao": "1996",
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "banco de dados",
+      "relacional",
+      "open-source",
+      "ACID"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Banco de dados NoSQL orientado a documentos, conhecido por sua flexibilidade e escalabilidade horizontal.",
+    "data_criacao": "2009",
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "banco de dados",
+      "NoSQL",
+      "documento",
+      "escalabilidade"
+    ]
+  },
+  {
+    "nome": "Kotlin",
+    "descricao": "Linguagem de programação moderna, concisa e pragmática que roda na JVM, amplamente utilizada para desenvolvimento Android.",
+    "data_criacao": "2011",
+    "link": "https://kotlinlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "JVM",
+      "mobile",
+      "backend"
+    ]
+  },
+  {
+    "nome": "Kubernetes (K8s)",
+    "descricao": "Sistema open-source para automatizar a implantação, escalonamento e gerenciamento de aplicações em containers.",
+    "data_criacao": "2014",
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "orquestração",
+      "containers",
+      "devops",
+      "cluster"
+    ]
+  },
+  {
+    "nome": "TypeScript",
+    "descricao": "Superset tipado estaticamente que compila para JavaScript puro, adicionando recursos de orientação a objetos.",
+    "data_criacao": "2012",
+    "link": "https://www.typescriptlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "frontend",
+      "backend",
+      "tipagem estática",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "Node.js",
+    "descricao": "Runtime ambiente que permite executar JavaScript do lado do servidor (backend), utilizando um modelo de I/O não bloqueante.",
+    "data_criacao": "2009",
+    "link": "https://nodejs.org/",
+    "tags": [
+      "runtime",
+      "backend",
+      "assíncrono",
+      "servidor"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Banco de dados na memória (in-memory) de código aberto, usado como cache, broker de mensagens e banco de dados de chave-valor.",
+    "data_criacao": "2009",
+    "link": "https://redis.io/",
+    "tags": [
+      "banco de dados",
+      "NoSQL",
+      "cache",
+      "key-value"
+    ]
+  },
+  {
+    "nome": "Flutter",
+    "descricao": "SDK de UI do Google para construir aplicações nativamente compiladas para mobile, web e desktop a partir de uma única base de código.",
+    "data_criacao": "2017",
+    "link": "https://flutter.dev/",
+    "tags": [
+      "mobile",
+      "framework",
+      "multiplataforma",
+      "UI/UX"
+    ]
+  },
+  {
+    "nome": "FastAPI",
+    "descricao": "Framework web moderno e rápido para construir APIs em Python, baseado em tipagem padrão.",
+    "data_criacao": "2018",
+    "link": "https://fastapi.tiangolo.com/",
+    "tags": [
+      "framework",
+      "backend",
+      "API",
+      "assíncrono"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar infraestrutura de forma declarativa e imutável.",
+    "data_criacao": "2014",
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "devops",
+      "IaC",
+      "cloud",
+      "provisionamento"
+    ]
+  },
+  {
+    "nome": "C#",
+    "descricao": "Linguagem de programação moderna, orientada a objetos, desenvolvida pela Microsoft e largamente utilizada no ecossistema .NET.",
+    "data_criacao": "2000",
+    "link": "https://docs.microsoft.com/pt-br/dotnet/csharp/",
+    "tags": [
+      "linguagem de programação",
+      ".NET",
+      "backend",
+      "desktop"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descricao": "Plataforma de streaming de eventos distribuída e tolerante a falhas, usada para pipelines de dados e aplicações de streaming em tempo real.",
+    "data_criacao": "2011",
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "streaming de dados",
+      "mensageria",
+      "distribuído",
+      "big data"
+    ]
+  },
+  {
+    "nome": "Nginx",
+    "descricao": "Servidor web de alto desempenho que também atua como proxy reverso, balanceador de carga e proxy HTTP/HTTPS.",
+    "data_criacao": "2004",
+    "link": "https://www.nginx.com/",
+    "tags": [
+      "servidor web",
+      "proxy reverso",
+      "devops",
+      "networking"
+    ]
+  },
+  {
+    "nome": "Scrum",
+    "descricao": "Framework ágil para desenvolvimento de produtos complexos, focado em entregas incrementais e colaboração.",
+    "data_criacao": "1990",
+    "link": "https://www.scrum.org/",
+    "tags": [
+      "metodologia ágil",
+      "gestão de projetos",
+      "desenvolvimento de software",
+      "processo"
+    ]
+  },
+  {
+    "nome": "Svelte",
+    "descricao": "Framework de UI que compila o código em código vanilla JavaScript na etapa de build, resultando em menor sobrecarga e melhor performance.",
+    "data_criacao": "2016",
+    "link": "https://svelte.dev/",
+    "tags": [
+      "frontend",
+      "framework",
+      "compilador",
+      "reativo"
+    ]
+  },
+  {
+    "nome": "Swift",
+    "descricao": "Linguagem de programação desenvolvida pela Apple para iOS, macOS, watchOS, tvOS e Linux, focada em segurança e velocidade.",
+    "data_criacao": "2014",
+    "link": "https://www.swift.org/",
+    "tags": [
+      "linguagem de programação",
+      "mobile",
+      "iOS",
+      "Apple"
+    ]
+  },
+  {
+    "nome": "Spring Boot",
+    "descricao": "Framework que simplifica a criação de aplicações Spring autônomas e prontas para produção, usando a convenção sobre configuração.",
+    "data_criacao": "2014",
+    "link": "https://spring.io/projects/spring-boot",
+    "tags": [
+      "framework",
+      "backend",
+      "microserviços",
+      "JVM"
+    ]
+  },
+  {
+    "nome": "AWS Lambda",
+    "descricao": "Serviço de computação serverless que permite rodar código em resposta a eventos sem provisionar ou gerenciar servidores.",
+    "data_criacao": "2014",
+    "link": "https://aws.amazon.com/lambda/",
+    "tags": [
+      "serverless",
+      "cloud computing",
+      "FaaS",
+      "AWS"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descricao": "Linguagem de consulta de dados e manipulação para APIs, dando aos clientes a capacidade de solicitar exatamente os dados necessários.",
+    "data_criacao": "2015",
+    "link": "https://graphql.org/",
+    "tags": [
+      "API",
+      "protocolo",
+      "backend",
+      "consulta de dados"
+    ]
+  },
+  {
+    "nome": "Neo4j",
+    "descricao": "Banco de dados de grafos nativo, otimizado para armazenar, gerenciar e analisar dados altamente interconectados.",
+    "data_criacao": "2007",
+    "link": "https://neo4j.com/",
+    "tags": [
+      "banco de dados",
+      "NoSQL",
+      "grafo",
+      "relacionamentos"
+    ]
+  },
+  {
+    "nome": "GitHub Actions",
+    "descricao": "Ferramenta de CI/CD integrada ao GitHub que facilita a automação de workflows de desenvolvimento de software.",
+    "data_criacao": "2018",
+    "link": "https://github.com/features/actions",
+    "tags": [
+      "CI/CD",
+      "devops",
+      "automação",
+      "cloud"
+    ]
+  }
+]
